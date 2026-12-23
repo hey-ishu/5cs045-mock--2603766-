@@ -1,0 +1,36 @@
+<style>
+body{
+	background-color: white;
+	font-size: Ariel;
+    margin: 30px;
+}
+h1{
+	text-align: center;
+	text-underline-position: blue;
+}
+form{
+	background-color: ;
+	width: 350px;
+	margin: auto;
+	padding: 25px;
+	border-radius: 25px;
+	border: 2px solid blue;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+
+}
+input, select{
+	padding: 10px;
+    border: 1px solid grey;
+    border-radius: 5px;
+
+} 
+buttom{
+	background-color: white;
+	color: black;
+	padding: 10px;
+	border: none;
+	cursor: pointer;
+}
+</style>
